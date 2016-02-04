@@ -29,6 +29,7 @@
 * Merge feature branch into development
 * Never close a branch! Archive it when done.
 
+
 # Git Shell Commands #
 ## New featureBranch ##
 
